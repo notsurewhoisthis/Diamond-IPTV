@@ -25,7 +25,7 @@ The application functions as a generic media player that allows users to play th
 
 ## Privacy Policy
 
-**Last updated: November 28, 2026**
+**Last updated: December 1, 2026**
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -87,6 +87,9 @@ The app uses Google Firebase Analytics and Crashlytics to count how features are
 - **Channel-start timings.** They include Your provider's server name and the stream's number, never Your username or password.
 - **What they don't include.** Your playlists, titles You watch, Your watch history, or any Trakt activity.
 - **How they're used.** Only to find crashes and slow channel starts. The reports aren't linked to You, and they aren't used for ads or tracking.
+
+#### Live football scores
+To show scores on the Sports pages and in Ask JamRun, the app sends the team names and dates from your guide to our own server (on Cloudflare), which looks them up with Bzzoiro Sports Data. Nothing that identifies you, your device or your playlists is sent, and the server keeps no record of who asked.
 
 #### Remote Config
 The app uses Google Firebase Remote Config to switch features on or off without an app update.
@@ -202,4 +205,4 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 ### Contact Us
 If you have any questions about this Privacy Policy, You can contact us:
 
-By email: hhazbay@gmail.com
+By email: help@jamrun.app
