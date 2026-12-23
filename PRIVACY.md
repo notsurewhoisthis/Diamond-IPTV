@@ -25,7 +25,7 @@ The application functions as a generic media player that allows users to play th
 
 ## Privacy Policy
 
-**Last updated: December 1, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -103,10 +103,23 @@ AI features are optional and stay off until You agree. Turn them on or off, toge
   - Help chat: Your question and JamRun's own help text.
   - Playlist help: the kind of error, the step that failed, the server's status code, the playlist type, Your device type and the app version, plus simple yes-or-no checks on how the address and login are written (for example, whether the address has a port or the login has a space). Never the address or the login itself.
   - Programme summaries ("What's this?"): the programme's title and description. On Apple TV, translations send the same.
-- **What's never sent.** Your playlists, their addresses, usernames or passwords, Your channel list or Your watch history. If You paste a link or a login into the help chat, the app doesn't send it.
+- **What's never sent.** Your playlists, their addresses, usernames or passwords, or Your channel list. Your watch history isn't sent either, except the summary described under "The Me page" below, and only if You turn that text on. If You paste a link or a login into the help chat, the app doesn't send it.
 - **Where results come from.** Ask JamRun's results come from Your own playlists and guide, matched on Your device, not from the AI. Sports answers (kick-off times, teams and channels) come only from Your guide. Guessed titles that aren't in Your playlists are marked "Not in your playlists".
 - **Translation.** On iPhone, iPad and Mac, translation is done on Your device by Apple and sends nothing.
 - **Google's handling.** JamRun uses Google's free Gemini service. Google may keep what's sent, may use it to improve its products, and people at Google may review it, so don't put personal details in questions.
+
+#### The Me page
+Me shows what You watched as a weekly edition. The figures, suggestions and covers are worked out on Your device, and the page works without AI.
+
+- **Off until You agree on the page.** The page asks first and lists what will be sent. Agreeing to the other AI features doesn't turn it on. The written text isn't offered at the moment: until it is, everyone sees the ready-made text, the page doesn't ask and nothing is sent.
+- **What's sent if You agree.** A short summary to Google's Gemini through Google Firebase when You open the page and a new edition is ready, about once a week: the titles of the films and series You watched, their genres, the playlist category each one is in (under its name in Your playlist, and left out if that holds the playlist's name, its server's name or a web address; a category can still show a provider's name if it is written another way), season and episode numbers, and whether You finished them or where You stopped; days, times and durations; the names of live programmes You watched, with the playlist category of the channel and its kind, but not the channel's name; the headlines of up to four earlier editions; and the app's language.
+- **What's never sent.** Usernames and passwords, playlist names and addresses, channel names, Your channel list, Your full category list, Your favorites and My list, titles in locked, hidden or adult categories, programmes whose name or guide category shows they are adult, titles You hide on the page, and anything that identifies You or Your device.
+- **Google's handling.** Google may keep the summary, may use it to improve its products, and people at Google may review it. Our Firebase project records AI requests for up to 30 days, not connected to You.
+- **On Your device.** The page's record and editions stay on the device and don't sync; only the mark of which edition You last opened does, through Your iCloud.
+- **Turning it off.** Settings, then Me or AI features. Clear Me, in Settings, deletes the record, editions and covers from that device.
+- **Covers.** Covers are made on Your device and shared only by You. They can name titles You watched; on iPhone, iPad and Mac You can leave the titles and clock times out. On iPhone and iPad a cover is added to Your Photos only when You tap Save picture, with permission to add photos only. The code on Apple TV opens jamrun.app/me on Your phone; the cover's text is in the part of the link after the #, which isn't sent to our server, and the page loads the picture from TMDB.
+
+The full policy is at https://jamrun.app/privacy.
 
 #### Update emails
 Signing up is optional and never pre-ticked. You can sign up in the app (during setup, once after an update, or in Settings) or at https://jamrun-iptv.netlify.app/updates.
